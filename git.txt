@@ -1,0 +1,27 @@
+1. check phiên bản git đang sử dụng
+
+-> git --version
+
+2. Khai báo tên địa chỉ email và tên
+
+-> git config --global user.name "..."
+
+-> git config --global user.email "thachhuu333@gmail.com"
+
+3. kiểm tra thông tin cá nhân mới nhập
+
+-> git config --list
+
+4. đẩy code lên github
+ -> git init
+ -> git remote {add link vừa tạo trên github}
+ -> git add.
+ -> git commit -m "name"
+ -> git push origin master
+// nếu chỉnh sửa code 
+  -> git add
+  -> git commit -m "name"
+-> git push origin master
+
+5. kéo code từ github về máy
+ -> git clone {đường link https}
